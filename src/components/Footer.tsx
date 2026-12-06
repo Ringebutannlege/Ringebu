@@ -77,12 +77,12 @@ export default function Footer() {
           <span className="md:ml-auto">
             Nettsida laget av{" "}
             <a
-              href="https://www.idweb.no"
+              href="https://www.nidus.no"
               target="_blank"
               rel="noopener"
               className="underline-offset-4 transition-colors hover:text-white hover:underline"
             >
-              ID-web
+              Nidus
             </a>
           </span>
         </div>
