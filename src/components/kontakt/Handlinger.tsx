@@ -8,7 +8,7 @@ import { tilSkjema } from "./tilSkjema";
 /**
  * The site's two actions side by side, the same on every page: call the
  * clinic, or ask for an appointment in the form. «Be om time» goes to the
- * form on this page when there is one (the front page, /symptomer, /dekning
+ * form on this page when there is one (the front page, /symptomer
  * and /kontakt end with it), and to /kontakt otherwise. `iSiden` only sets
  * the plain href, for a visitor without JavaScript.
  */

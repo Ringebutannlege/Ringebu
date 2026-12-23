@@ -36,7 +36,7 @@ export default function VilkarPage() {
         <section className="mt-14">
           <h2 className={H2}>Informasjonen på nettsiden</h2>
           <p className={P}>
-            Det du leser her om symptomer, behandlinger og støtteordninger er generell informasjon. Den erstatter ikke en undersøkelse hos tannlegen. Regler og satser hos HELFO, NAV og fylkeskommunen kan endre seg, så sjekk med dem før du søker.
+            Det du leser her om symptomer og behandlinger er generell informasjon. Den erstatter ikke en undersøkelse hos tannlegen.
           </p>
           <p className={P}>
             Har du vondt nå, ring oss på{" "}
