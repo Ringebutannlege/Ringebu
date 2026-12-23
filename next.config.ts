@@ -53,6 +53,8 @@ const nextConfig: NextConfig = {
       { source: "/wp-admin/:path*", destination: "/", permanent: true },
       { source: "/wp-login.php", destination: "/", permanent: true },
       { source: "/feed/:path*", destination: "/", permanent: true },
+      // The support-scheme pages were removed; Priser is the closest page left.
+      { source: "/dekning/:path*", destination: "/priser", permanent: true },
       // Design mockups were removed; old links go to the front page.
       { source: "/mockups/:path*", destination: "/", permanent: true },
     ];
